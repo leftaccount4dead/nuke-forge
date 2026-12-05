@@ -1,0 +1,17 @@
+[project]
+name = "nuke_forge"
+version = "0.1.0"
+description = "Python Discord server admin CLI — Rich TUI, 39 commands. Educational use on your own servers only."
+requires-python = ">=3.11"
+authors = [{ name = "leftaccount4dead" }]
+license = { text = "MIT" }
+
+[project.scripts]
+nuke-forge = "app.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
